@@ -1,0 +1,23 @@
+name: CI
+
+# Placeholder CI. There is no build, test suite, or lint step yet.
+# Real checks will be added incrementally as the project gains code
+# (see docs/development/ for the plan). Until then this workflow only
+# verifies that the repository checks out cleanly.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  placeholder:
+    name: Placeholder
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Placeholder check
+        run: echo "FileMorph CI placeholder — no build yet"
