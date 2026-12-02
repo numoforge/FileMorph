@@ -1,0 +1,24 @@
+name: Security
+
+# Placeholder security workflow. Dependency scanning, secret scanning,
+# and other checks will be wired in once the project has real
+# dependencies and a build. See SECURITY.md for reporting instructions.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "0 0 * * 1"
+
+jobs:
+  placeholder:
+    name: Placeholder
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Placeholder check
+        run: echo "FileMorph security placeholder — no scans configured yet"
