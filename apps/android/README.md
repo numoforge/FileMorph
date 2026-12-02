@@ -1,16 +1,14 @@
-# FileMorph Android
+# FileMorph Android — Out of Scope
 
-The planned native Android application for FileMorph: the same
-privacy-first, offline file conversion and processing toolkit, packaged
-for Android devices.
+> **Android is out of scope.** Per user decision 2026-12-02,
+> FileMorph is **web-only** — there is no Android app, and none is
+> planned or built.
 
-**Status: planned — not implemented.** There is no code here yet. The
-Android app is planned to share the core conversion logic with the web
-app (see `packages/`) and to use native components where the platform
-requires them (for example, native FFmpeg builds for media processing).
+This directory is retained only as a pointer so the decision is
+visible in the repository layout. Do not add Android code,
+Capacitor/Kotlin work, or Android build configuration here.
 
-Planned scope:
+The sole target is the web app in `apps/web/`, hosted on GitHub
+Pages at https://numoforge.github.io/FileMorph/.
 
-- On-device conversion, compression, inspection, and management.
-- No account, no uploads, no telemetry — files stay on the device.
-- Native integrations (share sheet, file picker) via `native/android/`.
+See [ADR 0005](../../docs/decisions/0005-web-only-github-pages.md).
