@@ -12,4 +12,7 @@ Architecture Decision Records, one file per decision.
 
 | # | Title | Status |
 |---|-------|--------|
-| — | (no decisions recorded yet) | — |
+| 0001 | Monorepo with npm workspaces | Accepted |
+| 0002 | Local-only processing | Accepted |
+| 0003 | Image conversion via Canvas, not FFmpeg | Accepted |
+| 0004 | No audio/video conversion in this release | Accepted |
